@@ -130,11 +130,11 @@ RULES for this table:
 
 ## Output & Delivery
 
-1. Save markdown to: `/Users/dingzhaohang/Desktop/高榕/日报/VC_Daily_Brief_YYYYMMDD.md`
+1. Save markdown to: `/Users/dingzhaohang/Desktop/高榕/日报/一级/VC_Daily_Brief_YYYYMMDD.md`
 2. Convert to docx:
    ```bash
-   pandoc "/Users/dingzhaohang/Desktop/高榕/日报/VC_Daily_Brief_YYYYMMDD.md" \
-     -o "/Users/dingzhaohang/Desktop/高榕/日报/VC_Daily_Brief_YYYYMMDD.docx" \
+   pandoc "/Users/dingzhaohang/Desktop/高榕/日报/一级/VC_Daily_Brief_YYYYMMDD.md" \
+     -o "/Users/dingzhaohang/Desktop/高榕/日报/一级/VC_Daily_Brief_YYYYMMDD.docx" \
      --toc --toc-depth=2
    ```
 3. Confirm both files exist and report file sizes.
