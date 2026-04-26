@@ -1,10 +1,8 @@
 # Daily Search Query Templates
 
-All queries should be scoped to the last 24 hours when possible. Use date filters like "April 25, 2026" or "today" or "yesterday".
+All queries scoped to last 24 hours when possible. Use date filters.
 
-## Core Media Sources (Chinese Tech/VC Media)
-
-When searching, always include media names to surface high-signal Chinese content:
+## Core Media Sources (Chinese Tech/VC)
 - 量子位, 新智元, 36氪, 雷锋网, 极客公园, 晚点LatePost
 - Z potential, 硬氪, Day1Global, 出海独角兽
 - 十字路口crossing, elsewhere, 投资界, 投中网
@@ -64,9 +62,9 @@ When searching, always include media names to surface high-signal Chinese conten
 - `VC 融资 种子轮 天使轮 今日 投资界 投中网`
 
 ## Query Strategy
-- Prioritize "today" / "yesterday" / specific date in queries
-- Always run Chinese and English queries in parallel
-- Include media names (量子位, 新智元, 36氪, etc.) to surface high-quality Chinese coverage
-- For WeChat/public account content: search with `site:mp.weixin.qq.com` or include media name + topic
-- Focus on: funding announcements, product launches, regulatory changes, strategic partnerships
-- Skip: general market commentary, earnings reports of public companies, rehashed news without new facts
+- Prioritize "today" / "yesterday" / specific date
+- Run Chinese and English queries in parallel
+- Include media names to surface high-quality Chinese coverage
+- For WeChat content: search with media name + topic
+- Focus on: funding announcements, product launches, regulatory changes
+- Skip: general commentary without new facts, price predictions, trading advice
